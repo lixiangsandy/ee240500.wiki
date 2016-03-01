@@ -21,7 +21,7 @@ CMake is an open-source, cross-platform family of tools designed to build, test 
 CMake is part of Kitware’s collection of commercially supported open-source platforms for software development.
 
 ## Related parts of our lab
-In this lab.We Use cmake as a tool to set auto cross-compile for OpenCV.
+In this lab,we use cmake as a tool to set auto cross-compile for OpenCV.
 
 ## Questions about the topic or our lab
 What is openCV?And why we use CMake to set auto cross-compile for it?
