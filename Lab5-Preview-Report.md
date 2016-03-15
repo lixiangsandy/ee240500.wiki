@@ -27,6 +27,7 @@
 
 * **Related parts of our lab**
 
+  We can use them to make dynamic figures about the data we have captured and show them on the web.
 * **Questions about the topic or our lab**
  
 nothing
