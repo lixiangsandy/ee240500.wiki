@@ -18,7 +18,8 @@ Nitrogen6x Board
 
 Javasript
 
-html
+Html
 
 ## Schematic or flow diagram of your system 
 
+小車行走時不斷掃描周圍狀況，利用超聲波測距或紅外測距來計算小車與障礙物之距離，將距離信息通過無線通訊傳到板子上，再由板子上寫好的程式對數據進行分析并發出指令控制小車動作，使小車順利走出迷宮。
