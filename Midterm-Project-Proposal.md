@@ -16,7 +16,7 @@ Nitrogen6x Board
 
 ### software
 
-Javasript
+Javasrcipt
 
 Html
 
