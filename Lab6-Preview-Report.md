@@ -14,6 +14,6 @@ The Yocto Project is an open source collaboration project that provides template
 
 In this lab,we will build a new root filesystem from sources with Yocto.The proceduces include 7 parts:Get source codes--Setup the build system--Build an image--Get Yocto-built images--Prepare to use the new kernel and the new rootfs--Add packages to new image--Create a custom layer.
 
-* **Questions about the topic or our lab** *
+* **Questions about the topic or our lab** 
 
 Why we built a new rfs? And what's the difference with the old one?
